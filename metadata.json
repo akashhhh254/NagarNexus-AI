@@ -1,0 +1,6 @@
+{
+  "name": "NagarNexus AI",
+  "description": "Predictive urban infrastructure intelligence platform for civic issue detection, geospatial analytics, duplicate clustering, explainable risk scoring, and preventive maintenance planning.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
